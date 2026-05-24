@@ -1,0 +1,18 @@
+{
+  "name": "workout-planner-backend",
+  "version": "1.0.0",
+  "description": "Backend for workout planner application - Express.js CRUD API.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["express", "backend", "workout", "exercise"],
+  "author": "Ammar Al Musawi",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.3",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.1"
+  }
+}
